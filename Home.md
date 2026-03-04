@@ -10,8 +10,8 @@
 
 # User-Centered Design Artifacts
 
-* [Personas and Scenarios](personas/)
-* [Sketches and Diagrams](sketches/)
+* [Personas and Scenarios](https://github.com/ChicoState/allergydetect/wiki/Personas-and-Scenarios/)
+* [Sketches and Diagrams](https://github.com/ChicoState/allergydetect/wiki/Sketches-and-Diagrams/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
 

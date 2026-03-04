@@ -1,4 +1,4 @@
-Personas:
+# Personas:
 
 1. Billy Bob, 22 year old male from San Diego California.
 Full time student at Chico State studying psychology, also works part time as a bartender.
@@ -36,7 +36,8 @@ Protect family members with dietary restrictions
 
 
 
-Scenarios:
+# Scenarios:
+
 1. Bob goes to the grocery store in between his Bio Psychology class and his math class; given that his math lab is like 3 hours long he needs something to get him through it. He notices a box of protein bars that seems like they would be very healthy. However, protein bars often have nuts or other secret ingredients with traces of them and he’s unsure of them. It'd really suck if he ate one during math class and suddenly instead of counting areas under the curve he’s counting the amount of time he has left to live. So Bob’s priority is to quickly scan an item and not have to read online the long list of ingredients he’s not familiar with before buying anything. Speed and reassurance.
 
 

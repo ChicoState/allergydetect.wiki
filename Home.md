@@ -4,7 +4,7 @@
 
 ## UX Team Members
 
-* **[Jake Baartman](https://chicostate.github.io/ux-jrbaartman/)** - !!!List of primary contributions!!!
+* **[Jake Baartman](https://chicostate.github.io/ux-jrbaartman/)** - Phase I: Introduction and Methods sections
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 

@@ -29,11 +29,11 @@
 
 * Personas and scenarios reinforced these findings: users want
 
-* * a simple, easy-to-use scan workflow
+   * a simple, easy-to-use scan workflow
 
-* * results that feel trustworthy and explainable (short “why” + flagged ingredient/warning)
+   * results that feel trustworthy and explainable (short “why” + flagged ingredient/warning)
 
-* * an app that works anywhere/anytime (quick access, minimal steps, consistent output)
+   * an app that works anywhere/anytime (quick access, minimal steps, consistent output)
 
 * Sketches and early diagrams reflect these priorities by emphasizing scan → verdict → reason, reducing unnecessary buttons, and adding error-tolerant features like easy rescan, quick profile edits from the result screen, and clearer handling of “Unclear” outcomes.
 

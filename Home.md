@@ -19,23 +19,23 @@
 
 **Executive Summary**
 
-* Competitive analysis showed that most competitor apps overlap heavily in core features (scan/search + ingredient info), but they vary a lot in how clearly they handle “may contain” / cross-contamination and how quickly they get users to a decision.
+* Competitive analysis showed that most of our competitors have the same core features, but they vary a lot in how clearly they handle may contain or cross-contamination and how quickly they get users to a decision.
 
-* Heuristic evaluation of a close competitor revealed major weaknesses in clarity under time pressure, especially around system status during scanning, uncertain results, and error recovery (rescan, wrong item, wrong profile settings).
+* Heuristic evaluation of a close competitor showed a major weaknesses in clarity under time pressure, especially around system status during scanning, uncertain results, and any possible errors when using the app, like using the wrong profile for a scan.
 
-* Users of AllergyDetect will strongly prefer an experience that is streamlined and extremely fast, because many decisions happen in the aisle with only a few minutes to spare.
+* Users of AllergyDetect will prefer an experience that is streamlined and extremely fast, that's because many decisions can happen in an aisle with only a few minutes to spare. (unless you're one of those people that walks up and down every aisle because you have nothing better to do.)
 
-* Clear confirmation and undo for important actions (editing allergies, changing severity/risk preferences, deleting saved items/history) will be important for trust and error tolerance.
+* Clear confirmation and an undo button for important actions will be important for trust and handling errors.
 
-* Personas and scenarios reinforced these findings: users want
+* Personas and scenarios helped us with these findings: users seem to want
 
-   * a simple, easy-to-use scan workflow
+   * a very simple, easy to use scanner
 
-   * results that feel trustworthy and explainable (short “why” + flagged ingredient/warning)
+   * results that feel trustworthy and explainable 
 
-   * an app that works anywhere/anytime (quick access, minimal steps, consistent output)
+   * an app that works anywhere and anytime with quick access and minimal steps.
 
-* Sketches and early diagrams reflect these priorities by emphasizing scan → verdict → reason, reducing unnecessary buttons, and adding error-tolerant features like easy rescan, quick profile edits from the result screen, and clearer handling of “Unclear” outcomes.
+* Sketches and early diagrams show our group's priorities by giving an example of its workflow: scan → deduce → make your choice. Focusing on reducing unnecessary buttons, and adding features like an easy rescan, quick profile edits from the result screen, and handling of outcomes.
 
 [Full phase I report](https://github.com/ChicoState/allergydetect/wiki/Phase-I/)
 

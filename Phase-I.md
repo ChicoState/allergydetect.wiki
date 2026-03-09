@@ -27,8 +27,14 @@ Finally, our personas and scenarios let us deduce that different users may inter
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+Across our personas and scenarios, competitive analysis, and heuristic evaluation, we discovered that AllergyDetect should be designed around fast decisions. Users that often shop with limited time and are anxious about their allergies. The MVP should perform a simple workflow: scan -> verdict -> and explanation if they want it. Instead of displaying too much information as many competitors do, AllergyDetect should give a surface level answer like SAFE, NOT SAFE, or WARNING. The option for an explanation showing what triggered the decision is a great addition as well.
+
+Our findings also showed that uncertainty is where users struggle the most, like when there's a cross contamination or may contain warning. When information is incomplete or may contain warnings appear, the app should explain why the result is uncertain and offer a next step, such as "treat as unsafe", or "view flagged warning text". This will reduce stress and help users make choices instead of giving up their purchase.
+
+Lastly, competitor weaknesses suggest that AllergyDetect should improve system feedback. The scan flow must clearly show system status; scanning, loading, found, not found. Users should always have recovery options too: an obvious scan again button, manual search if scanning fails, and quick access to edit allergies if results don’t match their profile.
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+A major limitation of this phase is that we do not have any user testing data yet. Many of our early conclusions are based on the personas and scenarios we brainstormed and on evaluating competitor apps, which means some assumptions may not show the real user behavior. In addition, our competitor testing was limited to a small set of apps and a limited number of scanned products, so database coverage and accuracy may be different depending on region, brands, or how available the product is.
+
+Heuristic evaluation identifies the usability problems but does not measure actual success rates with real users. Finally, allergy decision making is very personal. Some Users could interpret a warning sign differently. Because of these caveats, future phases should include user feedback from our group mates and testing.

@@ -16,7 +16,14 @@ Finally, we created personas and scenarios to represent different user types and
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+From our brainstorming of personas and scenarios, we found that users with allergies often shop under time pressure and cannot spend long reading ingredient labels. Many of our personas would need to make decisions quickly while moving through the store, such as between classes or after work. So inconsistent labels and “may contain” simply wouldn’t cut it. The scenarios showed users that want a very fast and clear answer about whether a product is safe.
+
+From the competitive analysis of existing food scanning and allergy apps, we found that many competitors focus on nutrition tracking or dieting instead of allergens. Some apps allow barcode scanning, but most of the time they just present a long list of nutrition info rather than a safe or not safe text. Additionally, competitor apps sometimes present uncertain warnings like “may contain traces” without clearly communicating the level of risk. With this in mind we can see that clarity and speed are very important improvements.
+
+The heuristic evaluation revealed lots of issues in competitor applications. Some apps don’t let you see the system status, because users are not shown whether the app is currently scanning, searching, or loading product information. We also noticed issues with matching between the system and the real world, ingredients were overly technical and difficult for non-expert users to understand. Error prevention was also weak in some apps if a product was not found in the database there wouldn’t be any text displayed; no help for the users was provided on what to do next.
+
+Finally, our personas and scenarios let us deduce that different users may interact with the system in different ways. For example, users with severe allergies prioritize safety warnings and reliability above all else. On the other side, users with dietary restrictions may focus more on ingredient filtering even though that is not the primary focus of our app. Some users might also prefer manual product lookup when scanning fails. With all this in mind we identified lots of key features for our design, like simple profile setups, quick large scan and scan again button, and a results page with SAFE or NOT SAFE as the main emphasis.
+
 
 ## Conclusions
 

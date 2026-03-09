@@ -23,7 +23,7 @@
 
 * Heuristic evaluation of a close competitor showed a major weaknesses in clarity under time pressure, especially around system status during scanning, uncertain results, and any possible errors when using the app, like using the wrong profile for a scan.
 
-* Users of AllergyDetect will prefer an experience that is streamlined and extremely fast, that's because many decisions can happen in an aisle with only a few minutes to spare. (unless you're one of those people that walks up and down every aisle because you have nothing better to do.)
+* Users of AllergyDetect will want an experience that is streamlined and extremely fast, that's because many decisions can happen in an aisle with only a few minutes to spare. 
 
 * Clear confirmation and an undo button for important actions will be important for trust and handling errors.
 

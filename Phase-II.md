@@ -1,6 +1,8 @@
+# Phase II: Refining interaction and designing wireframes 
+
 ## Introduction
 
-“Phase II: Refining interaction and designing wireframes” as a header, followed by a brief summary of the UX team's focus for this phase of work.
+A brief summary of the UX team's focus for this phase of work.
 
 ## Methods 
 

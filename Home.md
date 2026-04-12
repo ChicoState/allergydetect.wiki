@@ -46,7 +46,7 @@
 
 !!!Put phase II Executive Summary here!!!
 
-[Full phase II report](phaseII/)
+[Full phase II report](https://github.com/ChicoState/allergydetect/wiki/Phase-II)
 
 # Phase III: Prototypes and User Testing
 

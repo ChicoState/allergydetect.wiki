@@ -18,6 +18,6 @@
 
 <img width="402" height="874" alt="iPhone 17 - 6" src="https://github.com/user-attachments/assets/2b5b85ad-20f1-4dd7-b98c-a9f1b39519ee" />
 
-## Another one of the possible results is a WARNING screen to let the user know that this item they just scanned contains their allergy. Again, you can see the list of ingredients, change allergy profile, and scan another item if you wanted.
+## Another one of the possible results is a WARNING screen to let the user know that the item they just scanned contains their allergy. Again, you can see the list of ingredients, change allergy profile, and scan another item if you wanted.
 
 <img width="402" height="874" alt="iPhone 17 - 7" src="https://github.com/user-attachments/assets/5a8f94b9-0f3f-46d6-ab9b-148c8608414a" />

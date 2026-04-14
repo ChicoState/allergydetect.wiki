@@ -45,7 +45,17 @@ Phase II: Findings, Introduction.
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+* Cognitive walkthroughs with other UX participants showed that AllergyDetect’s overall workflow makes sense to first time users, especially because the allergy profile setup is straightforward and the large SCAN button clearly signals the next action.
+
+* The walkthroughs also revealed that the scanning step needs stronger system feedback so users feel confident the app is working. Clear status cues like “scanning,” “loading,” and “product found/not found” can reduce hesitation and prevent users from second guessing themselves.
+
+* It was also noted that the results screen is the most important point in the experience. SAFE and NOT SAFE are easy to interpret when displayed, but UNCLEAR might make people hesitate unless the app explains why the result is uncertain and gives a clear next step.
+
+* Informal feedback from the classroom demo confirmed that users want AllergyDetect to be fast, direct, and readable at a glance. A good idea for the app would be to prioritize the verdict and avoid overwhelming users with nutrition labels, while still showing the reason, such as what ingredient or warning caused the flag.
+
+* Feedback also suggested an addition for supporting intolerances. Instead of labeling intolerance results as simply “SAFE,” AllergyDetect could use a color coded scale, such as green, yellow, or red to better communicate risk levels and avoid sending mixed signals.
+
+* Overall, Phase II findings influenced updates to our wireframes by improving scan feedback, simplifying the results screen, and including how intolerances are communicated.
 
 [Full phase II report](https://github.com/ChicoState/allergydetect/wiki/Phase-II)
 

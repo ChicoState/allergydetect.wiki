@@ -6,7 +6,8 @@
 
 * **[Jake Baartman](https://chicostate.github.io/ux-jrbaartman/)** - Phase I: Executive Summary, Introduction, Methods, Conclusion, and Caveats sections
 * **[Kenai Toledo](https://chicostate.github.io/ux-ktoledo18/)** - Phase I: Findings sections
-* **[Jacob Buhler](https://chicostate.github.io/ux-jacobBuhler/)** - Phase I: 
+* **[Jacob Buhler](https://chicostate.github.io/ux-jacobBuhler/)** - Phase I:
+* **[Abram Jimenez](https://chicostate.github.io/ux-Tiggzzz/)** - Phase II: Methods 
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts

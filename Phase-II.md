@@ -18,7 +18,11 @@ Through structured evaluations from external UX evaluators, we gained a broader 
 
 ## Findings 
 
-For each method, detail each finding for each method to clarify new discoveries of users' needs
+The cognitive walkthrough showed that AllergyDetect’s basic flow is understandable, but usability depends on how clearly each screen communicates progress toward the goal. It was generally agreed upon that the login and allergy profile page was straight forward, and the large SCAN button makes the first step easy to identify. However, multiple walkthroughs of the app showed that the scanning step needs a better way to show feedback from the app; like "scanning", "loading", or "product found", so users know the app is working.
+
+They also noted that the results screen is the arguably the most important moment in the flow of the app. “SAFE” and “NOT SAFE” are easy to  understand when they are shown big and bold on the screen, but “UNCLEAR” created some hesitation, unless the screen explains what caused uncertainty and provides a recommended next step. I'm sure we already include this, but users agree there should always be an obvious “Scan Again” option, and if scanning fails, a manual search path should be available.
+
+Informal feedback showed that users want AllergyDetect to be fast, direct, and easy to interpret at a quick glance. A common theme was that the app should prioritize the final verdict; SAFE, NOT SAFE, UNCLEAR, and avoid overwhelming users with nutrition label information. Participants also emphasized transparency. They wanted to quickly see why a product was flagged, specifically which ingredient or warning statement triggered the decision. It also pointed out that uncertainty needs better explanation; participants preferred uncertainty to be treated as “here’s what we know and what to do next,” rather than a blank or vague result.
 
 ## Conclusions
 

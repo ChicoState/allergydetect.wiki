@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A brief summary of the UX team's focus for this phase of work.
+Phase II focused on refining AllergyDetect’s interaction design and turning conclusions from Phase I research into updated, user focused design artifacts. In this phase, our team used cognitive walkthroughs and informal feedback to evaluate how easily first time users could navigate our wireframes to accomplish the primary goal of quickly confirming whether a product is safe to consume based on a user’s allergy profile. The results of these methods gave us ideas to add to our wireframes, especially around improving clarity of the basic workflow, strengthening system feedback, and refining how results communicate risk.
 
 ## Methods 
 

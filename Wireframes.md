@@ -21,3 +21,5 @@
 # Another one of the possible results is a WARNING screen to let the user know that the item they just scanned contains their allergy. Again, you can see the list of ingredients, change allergy profile, and scan another item if you wanted.
 
 <img width="402" height="874" alt="iPhone 17 - 7" src="https://github.com/user-attachments/assets/5a8f94b9-0f3f-46d6-ab9b-148c8608414a" />
+
+# This completes the scenario of what using Allergy Detect for the first time would be like. We tried to make it as simple and straightforward as possible, as our main focus is to make this app not just easy to use, but extremely fast for people who need it.

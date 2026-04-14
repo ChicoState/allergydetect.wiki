@@ -6,7 +6,7 @@
 
 <img width="402" height="874" alt="iPhone 17 - 8" src="https://github.com/user-attachments/assets/be98fe74-1ef6-4853-a61f-757a2e43b4f6" />
 
-## After choosing the allergies to scan for, it brings you to the scanning screen where you can either scan an item or re-choose what allergy profile you want to use.
+# After choosing the allergies to scan for, it brings you to the scanning screen where you can either scan an item or re-choose what allergy profile you want to use.
 
 <img width="402" height="874" alt="iPhone 17 - 2" src="https://github.com/user-attachments/assets/2998277c-b14d-4f4d-8027-248f25e60262" />
 

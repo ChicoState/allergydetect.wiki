@@ -14,7 +14,7 @@ At each step, evaluators answered standard cognitive walkthrough questions to as
 
 The cognitive walkthrough revealed both strengths and weaknesses in the interface. Some evaluators found the login process and scanning results clear and easy to understand, but others also identified issues with setting allergies, unclear navigation, and confusion around scanning functionality. In particular they identified confusion whether to use barcode or image scanning.
 
-In addition to the cognitive walkthrough, we gathered informal feedback during a live demo presented to a classroom of undergraduate software engineering students. During the demo, we asked questions about what could be improved, the clarity of the interface, and overall ease of use. Students shared that if a product includes intolerances, the app should not label it as “safe,” but instead use clearer indicators such as separate color labels (green, yellow, or red) rather than combining them.
+In addition to the cognitive walkthrough, we gathered informal feedback during a live demo presented to a classroom of undergraduate software engineering students.
 
 Through structured evaluations from external UX evaluators and informal classroom feedback, we gained a broader understanding of usability issues and user expectations. We used these insights to implement design revisions within our wireframes to improve how users complete tasks quickly and confidently.
 

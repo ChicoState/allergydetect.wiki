@@ -40,7 +40,7 @@
 
 [Full phase I report](https://github.com/ChicoState/allergydetect/wiki/Phase-I/)
 
-# Phase II: Refining interaction and designing wireframes
+# Phase II: Refining Interaction and Designing Wireframes
 
 **Executive Summary**
 

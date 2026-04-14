@@ -34,4 +34,10 @@ Discoveries derived from the methods and their findings. Interpret how the findi
 
 ## Caveats
 
-Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc.
+A major limitation of this phase is that the cognitive walkthrough was conducted with a small number of external UX evaluators, which may not fully represent the behavior of all target users. While the evaluators followed a structured process, they are still making assumptions about how a first-time user would act, rather than observing real user behavior in a live setting.
+
+Additionally, the walkthrough focused on static wireframes rather than a fully functional app. This limited our ability to evaluate real interactions such as system response time, scanning accuracy, or how users react to errors in real use. Because of this, some usability issues, related to real world performance may have been missed.
+
+The informal feedback gathered during the classroom demo was helpful, but it was limited to a specific group of undergraduate software engineering students. This group may not reflect the full range of users, particularly those with severe allergies or different levels of experience with mobile apps.
+
+Because of these caveats, future phases should include testing with a broader and more representative set of users, and include interaction with a fully functional prototype.

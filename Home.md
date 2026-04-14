@@ -8,7 +8,7 @@
 Phase II: Findings
 * **[Kenai Toledo](https://chicostate.github.io/ux-ktoledo18/)** - Phase I: Findings sections
 * **[Jacob Buhler](https://chicostate.github.io/ux-jacobBuhler/)** - Phase I:
-* **[Abram Jimenez](https://chicostate.github.io/ux-Tiggzzz/)** - Phase II: Methods 
+* **[Abram Jimenez](https://chicostate.github.io/ux-Tiggzzz/)** - Phase II: Methods and Caveats
 
 # User-Centered Design Artifacts
 

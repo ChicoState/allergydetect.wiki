@@ -4,8 +4,8 @@
 
 ## UX Team Members
 
-* **[Jake Baartman](https://chicostate.github.io/ux-jrbaartman/)** - Phase I: Executive Summary, Introduction, Methods sections. 
-Phase II: Findings, Introduction sections.
+* **[Jake Baartman](https://chicostate.github.io/ux-jrbaartman/)** - Phase I: Executive Summary, Introduction, Methods. 
+Phase II: Findings, Introduction.
 * **[Kenai Toledo](https://chicostate.github.io/ux-ktoledo18/)** - Phase I: Findings sections
 * **[Jacob Buhler](https://chicostate.github.io/ux-jacobBuhler/)** - Phase II: Conclusion
 * **[Abram Jimenez](https://chicostate.github.io/ux-Tiggzzz/)** - Phase II: Methods and Caveats

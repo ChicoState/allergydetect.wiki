@@ -2,7 +2,7 @@
 
 <img width="402" height="874" alt="iPhone 17 - 1" src="https://github.com/user-attachments/assets/3f34a084-d366-4129-8765-9e394c68a5db" />
 
-# After logging in, leads into the main page where you choose what allergies to scan for.
+# After logging in, it leads into the profile setup page where you choose what allergies to scan for, and even setup multiple allergy profiles.
 
 <img width="402" height="874" alt="iPhone 17 - 8" src="https://github.com/user-attachments/assets/be98fe74-1ef6-4853-a61f-757a2e43b4f6" />
 

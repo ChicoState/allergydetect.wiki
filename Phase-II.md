@@ -30,7 +30,15 @@ When faced with a question about intolerances, like lactose or gluten, feedback 
 
 ## Conclusions
 
-Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights.
+After running a cognitive walkthrough and gathering some informal feedback, a few clear patterns emerged in how people actually use and understand AllergyDetect. For the most part, the core workflow makes sense to most users, but how well the app works really comes down to how fast and clearly it gets information across at each step.
+
+One of the biggest things we noticed is that users need immediate feedback to feel like the app is actually doing something. If there's no visual cue while something like a scan is happening, people start second-guessing whether it's even working. That finding pushed us to make real-time system feedback a priority in the design, so users always have a sense of what's going on under the hood. We also found that when someone's trying to make a quick call about whether a food is safe for them, the last thing they want is to decode a bunch of information. People want one clear answer, backed up by just enough detail to make sense of it. That's why the results screen is designed around a dominant verdict first, with the reasoning there if you want it.
+
+Something else that came up was how the app handles uncertainty. Unclear results aren't automatically a dealbreaker for users, but what actually bothers people is when the app is vague about why something's unclear and doesn't tell them what to do next. So instead of leaving users hanging with ambiguous messaging, we redesigned that part to give real, actionable next steps.
+
+Additionally, user responses around food intolerances suggest that a simple yes or no system is not always enough to represent risk. In many cases, safety is not absolute, and users could benefit from understanding different levels of caution. This led to the decision to incorporate a more flexible risk communication approach, such as a color-coded system, allowing the interface to reflect real-world uncertainty better.
+
+Overall, these conclusions highlight that the effectiveness of AllergyDetect depends on how well it communicates information rather than how much information it provides. By simplifying the interface, improving clarity, and supporting quick decision-making, the updated wireframes make the app easier to use and understand. These insights will continue to inform future iterations of the design as the project moves forward.
 
 ## Caveats
 

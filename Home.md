@@ -63,6 +63,16 @@ Phase II: Executive Summary, Introduction, Findings.
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+* Usability testing with 4 participants showed that AllergyDetect’s main idea is clear and useful. Most users understood that the app is meant to help them quickly decide if a food product is safe based on their allergy profile.
+
+* Participants responded well to the results screen. The large SAFE/UNSAFE message and color coding made the results easy to understand, and users said it helped them feel more confident when making a decision.
+
+* The scanning feature was also seen as one of the easiest parts of the app, but the first scanning screen still needs clearer instructions. Some users were confused by the barcode image before pressing scan, so the app should make the next step more obvious.
+
+* Profile setup worked well overall, but the test showed that the allergy options need to be more flexible. The prototype was missing gluten as an option, which made the task harder for some participants. A custom input field or more complete allergy list would make the app more useful.
+
+* Users also suggested features that could improve the experience, such as family profiles, stronger warnings for unsafe products, and better support for different food restrictions.
+
+* Phase III confirmed that AllergyDetect has a strong workflow: scan → check result → make a decision. The biggest improvements should focus on clearer scan instructions, more flexible profile setup, and stronger safety feedback while keeping the simple results screen.
 
 [Full phase III report](https://github.com/ChicoState/allergydetect/wiki/Phase-III)

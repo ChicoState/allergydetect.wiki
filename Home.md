@@ -14,7 +14,7 @@ Phase II: Executive Summary, Introduction, Findings. Phase III: Executive Summar
 
 * [Personas and Scenarios](https://github.com/ChicoState/allergydetect/wiki/Personas-and-Scenarios/)
 * [Sketches and Diagrams](https://github.com/ChicoState/allergydetect/wiki/Sketches-and-Diagrams/)
-* [Wireframes](#) - Coming Soon
+* [Wireframes](https://github.com/ChicoState/allergydetect/wiki/Wireframes)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs

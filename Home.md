@@ -65,4 +65,4 @@ Phase II: Executive Summary, Introduction, Findings.
 
 !!!Put phase II Executive Summary here!!!
 
-[Full phase III report](phaseIII/)
+[Full phase III report](https://github.com/ChicoState/allergydetect/wiki/Phase-III)

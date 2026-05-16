@@ -8,19 +8,19 @@ We conducted a formative usability test of our prototype, Allergy Detect. This m
 
 The test was moderated, meaning one team member guided the participant through the session. We also used a think aloud method, where participants were asked to say what they were thinking while using the app. This helped us understand what users expected, what felt clear, and where they got confused. The protocol told participants that this was not a test of them, but a test of the app.
 
-We tested the prototype with 4 participants. Participants had different levels of experience with allergies and checking food labels. Some participants had allergies, while others did not. Most participants said they usually check food labels manually when shopping. The main material used in the study was our mobile prototype for Allergy Detect. Participants completed three main tasks and answered follow-up questions after each task.
+A total of 6 participants (n = 6) completed the usability test. Participants had varying levels of experience with allergies and allergy-related apps. Some participants had allergies themselves, while others regularly checked ingredient labels for family members or personal dietary reasons. Most participants reported manually reading ingredient labels while shopping instead of using technology-based solutions.
 
 **Task 1: Scan/find a safe product**
 
-Participants were asked to find a chocolate cake without peanuts. This task tested whether users could understand the scanning flow and use the app to decide if a product was safe. This mainly tested learnability, efficiency, and task success. The follow up difficulty and satisfaction questions helped us understand how easy and satisfying the scanning process felt.
+Participants were asked to find a chocolate cake without peanuts. This task tested whether users could understand the scanning flow and use the app to decide if a product was safe. We measured task success, participant comments, difficulty ratings, and observed how efficiently participants moved through the scanning process.
 
 **Task 2: Set up an allergy profile**
 
-Participants were asked to set up a child’s profile with a gluten restriction. This task tested whether users could find and use the profile setup feature. This mainly tested navigation, flexibility, and whether the profile options matched user needs. We wanted to see if users could easily find and use the profile setup feature. This helped us understand whether the app’s navigation made sense.
+Participants were asked to set up a child’s profile with a gluten restriction. This task tested whether users could find and use the profile setup feature. We measured completion success, difficulty ratings, and comments regarding profile management and customization. We wanted to see if users could easily find and use the profile setup feature. This helped us understand whether the app’s navigation made sense.
 
 **Task 3: Interpret scan results**
 
-Participants were shown a product result and asked what they thought it meant. This task tested whether users understood the result screen, especially the safe/unsafe message, colors, and ingredient information. This mainly tested clarity, confidence, and trust. The follow up questions asked what information was most useful and what was missing or unclear. This helped us learn what parts of the results screen should stay and what parts need improvement.
+Participants were shown a product result and asked what they thought it meant. This task tested whether users understood the result screen, especially the safe/unsafe message, colors, and ingredient information. We collected comments, ratings, and observations related to clarity, confidence, and trust in the information presented. The follow up questions asked what information was most useful and what was missing or unclear. This helped us learn what parts of the results screen should stay and what parts need improvement.
 
 
 ## Findings 
@@ -46,4 +46,13 @@ Overall, this formative usability test gave us a clear picture of what is workin
 
 ## Caveats
 
+First off the sample size of participants was relatively small with only 6, nonetheless we discovered lots of things to make improvements on.
+
+Second, or prototype was very crude and minimal being made on Figma from the wireframe and given interaction abilities. This caused participants to encounter limitations caused by the prototype itself rather than the intended design. This is also 100% due to it being our first time making a prototype with Figma at all which shouldn't be overlooked.
+
+Third, the test was performed inside a study room in a quiet environment, not in a store with distractions, noise, and perhaps a sense of urgency, so perhaps the time taken could be more in real-world scenarios.
+
+Finally, most of out participants didn't have allergies and weren't familiar with the process or struggle of having one. Due to lack of participants we did not make it a requirement to have allergies, so this could lead to us not catering 100% to the main demographic of our app.
+
+Despite these limitations, the usability test successfully identified clear strengths and weaknesses within the prototype and provided good feedback for improving the next design of Allergy Detect.
 

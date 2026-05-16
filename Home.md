@@ -6,7 +6,7 @@
 
 * **[Jake Baartman](https://chicostate.github.io/ux-jrbaartman/)** - Phase I: Executive Summary, Introduction, Methods, Conclusion, Caveats. 
 Phase II: Executive Summary, Introduction, Findings. Phase III: Executive Summary, Introduction, Methods.
-* **[Kenai Toledo](https://chicostate.github.io/ux-ktoledo18/)** - Phase I: Findings sections
+* **[Kenai Toledo](https://chicostate.github.io/ux-ktoledo18/)** - Phase I: Findings sections. Phase III: Methods, Findings, Caveats.
 * **[Jacob Buhler](https://chicostate.github.io/ux-jacobBuhler/)** - Phase II: Conclusion, Phase III: Findings, Conclusion
 * **[Abram Jimenez](https://chicostate.github.io/ux-Tiggzzz/)** - Phase II: Methods and Caveats
 
